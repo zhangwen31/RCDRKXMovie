@@ -1,0 +1,6 @@
+framework module RCDRKXMovie {
+  umbrella header "RCDRKXMovie.h"
+  export *
+
+  module * { export * }
+}
